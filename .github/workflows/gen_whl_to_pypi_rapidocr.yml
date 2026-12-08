@@ -8,7 +8,7 @@ on:
 jobs:
   TestAndPublish:
     if: github.repository == 'RapidAI/RapidOCR'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Pull latest code
