@@ -4,6 +4,13 @@
 from enum import Enum
 
 
+class InferencePrecisionHint(Enum):
+    F32 = "f32"
+    BF16 = "bf16"
+    F16 = "f16"
+    UNDEFINED = "undefined"
+
+
 class DeviceType(Enum):
     CPU = "cpu"
     CUDA = "cuda"
@@ -19,6 +26,7 @@ class LangDet(Enum):
     CH = "ch"
     EN = "en"
     MULTI = "multi"
+    ID = "id"
 
 
 class LangCls(Enum):
@@ -42,6 +50,7 @@ class LangRec(Enum):
     ESLAV = "eslav"
     TH = "th"
     EL = "el"
+    ID = "id"
 
 
 class OCRVersion(Enum):
